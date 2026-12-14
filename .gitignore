@@ -1,0 +1,9 @@
+target/
+*.nbm
+*.log
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+nbactions.xml
+nb-configuration.xml
